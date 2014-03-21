@@ -1,5 +1,3 @@
-# Roles
-
 Ojs has 14 types of role definition.
 
 | Role Name 					| Role Description							|
