@@ -8,3 +8,6 @@ Welcome to the OJS wiki!
 ## how to
 * [REST](/okulbilisim/ojs/wiki/howtorest)
 * [Entity](/okulbilisim/ojs/wiki/howtoentity)
+
+## Mock-up
+* [Search](/okulbilisim/ojs/wiki/search)
