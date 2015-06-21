@@ -1,7 +1,7 @@
 Welcome to the OJS wiki!
 
 * Getting Started
-* Installation
+* [Installation](https://github.com/okulbilisim/ojs/blob/master/docs/INSTALL.md)
 * [Data Structure](http://dbpatterns.com/documents/531096ba9785db3d7764801e/)
 * [Roles](/okulbilisim/ojs/wiki/Roles)
 
